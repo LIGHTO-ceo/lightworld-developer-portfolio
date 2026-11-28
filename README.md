@@ -31,3 +31,9 @@ This site is plain static HTML, CSS and JavaScript, so it needs no build command
 5. GitHub Pages will show the published site address in the same settings page after deployment finishes.
 
 No secrets or API keys are used. Add a canonical URL and social sharing image after choosing a domain.
+
+## Project demonstrations
+
+The `lighto.html` and `lightride.html` pages provide project details and browser-only interactions linked from Selected Work. These previews use scripted sample responses and mock ride data; they do not connect to the desktop apps, production APIs, payment systems or live users. Light Ride artwork is identified as concept art rather than finished app screenshots.
+
+Lighto's demo page uses `assets/lighto-demo.mov` for its desktop recording. The supplied MOV is HEVC encoded; playback depends on the visitor's browser and device codec support, with a download link provided as a fallback.
